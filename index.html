@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>푸른군군청 - 행복한 미래, 함께하는 푸른군</title>
+    <style>
+        /* 기본 스타일 초기화 */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Malgun Gothic', sans-serif; line-height: 1.6; color: #333; background-color: #f4f7f9; }
+        a { text-decoration: none; color: inherit; }
+
+        /* 헤더 영역 */
+        header { background-color: #fff; border-bottom: 2px solid #0056b3; padding: 20px 0; }
+        .container { width: 80%; margin: 0 auto; overflow: hidden; }
+        .logo { float: left; font-size: 28px; font-weight: bold; color: #0056b3; }
+        nav { float: right; margin-top: 10px; }
+        nav ul { list-style: none; }
+        nav ul li { display: inline; margin-left: 25px; font-weight: 600; }
+        nav ul li a:hover { color: #0056b3; }
+
+        /* 히어로 섹션 */
+        .hero { 
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                        url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 350px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            text-align: center;
+        }
+        .hero h2 { font-size: 40px; margin-bottom: 10px; }
+
+        /* 메인 콘텐츠 */
+        .main-content { padding: 40px 0; display: flex; gap: 20px; }
+        .card { background: #fff; padding: 20px; border-radius: 8px; flex: 1; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .card h3 { border-left: 5px solid #0056b3; padding-left: 10px; margin-bottom: 15px; color: #0056b3; }
+        .card ul { list-style: none; }
+        .card ul li { padding: 8px 0; border-bottom: 1px dotted #ccc; font-size: 14px; }
+        .card ul li:last-child { border-bottom: none; }
+
+        /* 바로가기 서비스 */
+        .services { display: flex; justify-content: space-between; margin-top: 30px; text-align: center; }
+        .service-item { flex: 1; background: #0056b3; color: #fff; margin: 0 5px; padding: 20px; border-radius: 5px; cursor: pointer; transition: 0.3s; }
+        .service-item:hover { background: #003d82; }
+
+        /* 푸터 */
+        footer { background: #333; color: #fff; padding: 30px 0; margin-top: 50px; font-size: 13px; }
+        .footer-info { text-align: center; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">🌿 푸른군군청</div>
+            <nav>
+                <ul>
+                    <li><a href="#">군정소식</a></li>
+                    <li><a href="#">민원안내</a></li>
+                    <li><a href="#">정보공개</a></li>
+                    <li><a href="#">군민참여</a></li>
+                    <li><a href="#">관광정보</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div>
+            <h2>행복한 미래를 여는 청정 도시, 푸른군</h2>
+            <p>군민의 목소리에 귀 기울이는 공감 행정을 펼치겠습니다.</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="services">
+            <div class="service-item">📄 민원신청</div>
+            <div class="service-item">🏢 조직도</div>
+            <div class="service-item">📅 행사일정</div>
+            <div class="service-item">📢 공고고시</div>
+            <div class="service-item">🚌 교통정보</div>
+        </div>
+
+        <div class="main-content">
+            <div class="card">
+                <h3>공지사항</h3>
+                <ul>
+                    <li>[공고] 2024년 상반기 정기 주차장 점검 안내</li>
+                    <li>[안내] 푸른군 도서관 야간 개장 시간 변경</li>
+                    <li>[홍보] 제15회 푸른산 나물 축제 개최 안내</li>
+                    <li>[소식] 미세먼지 저감조치 시행에 따른 안내</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>보도자료</h3>
+                <ul>
+                    <li>푸른군, '가장 살기 좋은 마을' 대상 수상</li>
+                    <li>첨단 스마트 농업 복합단지 조성 착공식</li>
+                    <li>전통시장 현대화 사업으로 지역 경제 활성화</li>
+                    <li>찾아가는 복지 서비스, 취약계층 돕기 앞장</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container footer-info">
+            <p>(12345) 푸른군 푸른읍 중앙로 1 | 대표전화: 033-123-4567 | 팩스: 033-123-4568</p>
+            <p>Copyright &copy; 2024 PUREUN-GUN. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
